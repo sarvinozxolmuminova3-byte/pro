@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Future Career - IT Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#000;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* PARTICLES BACKGROUND */
+#particles{
+    position:fixed;
+    width:100%;
+    height:100%;
+    z-index:-1;
+}
+
+/* NAVBAR */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:rgba(0,0,0,0.9);
+    border-bottom:1px solid #00ff88;
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:800;
+    color:#00ff88;
+}
+
+.nav-right{
+    font-size:14px;
+    color:#00ff88;
+    border:1px solid #00ff88;
+    padding:6px 15px;
+    border-radius:30px;
+}
+
+/* HEADER */
+header{
+    text-align:center;
+    padding:140px 20px 100px;
+}
+
+header h1{
+    font-size:48px;
+    color:#00ff88;
+}
+
+.typing{
+    margin-top:20px;
+    font-size:22px;
+    color:#ccc;
+    min-height:30px;
+}
+
+/* SCROLL ANIMATION */
+section{
+    padding:100px 10%;
+    opacity:0;
+    transform:translateY(60px);
+    transition:all 1s ease;
+}
+
+section.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+.big-text{
+    font-size:20px;
+    line-height:1.9;
+    text-align:center;
+    max-width:1000px;
+    margin:auto;
+    color:#ddd;
+}
+
+/* CARDS */
+.cards{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:40px;
+    margin-top:60px;
+}
+
+.card{
+    background:#111;
+    width:320px;
+    border-radius:20px;
+    overflow:hidden;
+    border:1px solid #00ff88;
+    transition:0.4s;
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card h3{
+    color:#00ff88;
+    margin-bottom:10px;
+}
+
+.card p{
+    color:#ccc;
+    font-size:15px;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px #00ff88;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:30px;
+    border-top:1px solid #00ff88;
+    color:#00ff88;
+    background:#000;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    header h1{
+        font-size:32px;
+    }
+
+    .typing{
+        font-size:18px;
+    }
+
+    .cards{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .card{
+        width:90%;
+    }
+
+    section{
+        padding:70px 5%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div id="particles"></div>
+
+<nav>
+    <div class="logo">IT Future</div>
+    <div class="nav-right" id="clock"></div>
+</nav>
+
+<header>
+    <h1>Xolmuminova Sarvinoz</h1>
+    <div class="typing" id="typing"></div>
+</header>
+
+<section>
+    <p class="big-text">
+        Information Technology is transforming the modern world. Developers create intelligent systems, 
+        powerful applications, artificial intelligence platforms, and secure cybersecurity systems. 
+        Programming is not only about writing code — it is about solving problems and building the future.
+    </p>
+</section>
+
+<section>
+<div class="cards">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=60">
+        <div class="card-content">
+            <h3>Coder</h3>
+            <p>Coders write instructions in programming languages to build digital systems and websites.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="./p.jpg">
+        <div class="card-content">
+            <h3>Programmer</h3>
+            <p>Programmers design complete software systems and solve complex technical problems.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="./a.jpg">
+        <div class="card-content">
+            <h3>Information Technology</h3>
+            <p>IT includes AI, cybersecurity, cloud computing, and networking technologies.</p>
+        </div>
+    </div>
+
+</div>
+</section>
+<section>
+  <h2 style="text-align:center; color:#00ff88; margin-bottom:40px;">Contact Me</h2>
+  <form style="max-width:600px; margin:auto; display:flex; flex-direction:column; gap:15px;">
+    <input type="text" placeholder="Your Name" required style="padding:12px; border-radius:10px; border:1px solid #00ff88; background:#111; color:white;">
+    <input type="email" placeholder="Your Email" required style="padding:12px; border-radius:10px; border:1px solid #00ff88; background:#111; color:white;">
+    <textarea placeholder="Your Message" rows="5" required style="padding:12px; border-radius:10px; border:1px solid #00ff88; background:#111; color:white;"></textarea>
+    <button type="submit" style="padding:12px; border-radius:10px; border:none; background:#00ff88; color:#000; font-weight:600; cursor:pointer;">Send Message</button>
+  </form>
+</section>
+<footer>
+© 2026 Sarvinoz Xolmuminova | Future IT Specialist
+</footer>
+
+<script>
+/* CLOCK */
+function updateClock(){
+    const now = new Date();
+    const options = { month: 'long' };
+    const monthName = new Intl.DateTimeFormat('en-US', options).format(now);
+
+    const hours = String(now.getHours()).padStart(2,'0');
+    const minutes = String(now.getMinutes()).padStart(2,'0');
+    const seconds = String(now.getSeconds()).padStart(2,'0');
+    const day = now.getDate();
+    const year = now.getFullYear();
+
+    document.getElementById("clock").textContent =
+        `${hours}:${minutes}:${seconds} | ${day} ${monthName} ${year}`;
+}
+setInterval(updateClock,1000);
+updateClock();
+
+/* TYPING EFFECT */
+const text = "Future Programmer | Web Developer | IT Specialist";
+let i = 0;
+function typing(){
+    if(i < text.length){
+        document.getElementById("typing").innerHTML += text.charAt(i);
+        i++;
+        setTimeout(typing,60);
+    }
+}
+typing();
+
+/* SCROLL ANIMATION */
+const sections = document.querySelectorAll("section");
+
+window.addEventListener("scroll",()=>{
+    sections.forEach(sec=>{
+        const top = sec.getBoundingClientRect().top;
+        if(top < window.innerHeight - 100){
+            sec.classList.add("show");
+        }
+    });
+});
+
+/* PARTICLES */
+const canvas = document.createElement("canvas");
+document.getElementById("particles").appendChild(canvas);
+const ctx = canvas.getContext("2d");
+
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+
+let particlesArray = [];
+
+for(let i=0;i<80;i++){
+    particlesArray.push({
+        x:Math.random()*canvas.width,
+        y:Math.random()*canvas.height,
+        size:Math.random()*2,
+        speedX:(Math.random()-0.5)*0.5,
+        speedY:(Math.random()-0.5)*0.5
+    });
+}
+
+function animateParticles(){
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    ctx.fillStyle="#00ff88";
+    particlesArray.forEach(p=>{
+        ctx.beginPath();
+        ctx.arc(p.x,p.y,p.size,0,Math.PI*2);
+        ctx.fill();
+        p.x+=p.speedX;
+        p.y+=p.speedY;
+
+        if(p.x<0||p.x>canvas.width) p.speedX*=-1;
+        if(p.y<0||p.y>canvas.height) p.speedY*=-1;
+    });
+    requestAnimationFrame(animateParticles);
+}
+animateParticles();
+</script>
+
+</body>
+</html>
